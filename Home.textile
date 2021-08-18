@@ -1,0 +1,11 @@
+Esta aplicación trata sobre el tema de las emociones y la salud mental de las personas, busca dar un tipo de acompañamiento indirecto, donde le ofrece al usuario diferentes actividades para que se distraiga de sus actividades cotidianas y su rutina, para así despejar su mente y lograr equilibrar un poco sus emociones en los momentos difíciles, dado al nivel de concentración que puede alcanzar a adquirir al realizar cada actividad propuesta por la aplicación según la complejidad. Tendrá 6 interfaces, las cuales son:
+1. MI PERFIL: En esta sección el usuario ingresa su nombre, su género y una foto de perfil si lo desea o un avatar, éstos contribuirán a la personalización de la aplicación.
+2. MANDALAS: Donde el usuario podrá escoger su favorita, la cual podrá colorear con unas herramientas dadas.
+3. YOGA TIME: Será donde el usuario podrá relajarse y encontrar los puntos de sanación de su cuerpo, y así lograr una tranquilidad para su día a día.
+4. AUDIOCUENTOS: Ayudará a identificar las emociones mediante diferentes audiocuentos, donde el usuario podrá escoger su favorito y escucharlo.
+5.  MÚSICA: Habrá diferentes tipos de melodías que te harán sentir un rato agradable, divertido y tranquilo.
+6. ANIMATEXT: Todos los días el usuario recibirá una notificación donde habrá una frase motivadora.
+
+
+
+
