@@ -1,0 +1,5 @@
+La depresión es el trastorno mental más común que se da en la población en general, es la patología con uno de los diagnósticos clínicos más discapacitante, y se estima que en el año 2020 será la segunda causa de enfermedad en el mundo, apenas superada por las enfermedades cardiovasculares. 
+
+Uno de cada ocho adolescentes y uno de cada treinta y tres niños experimentará depresión. Está afecta negativamente su crecimiento y desarrollo, su rendimiento escolar, al igual que las relaciones familiares, incentiva el consumo de drogas, la violencia y pueden llevar al suicidio. Su presencia se atribuye a los cambios físicos, afectivo emocionales, sociales e intelectuales.
+
+El suicidio es la tercera causa de muerte para los jóvenes de edades comprendidas entre los 15 y los 19 años. No abordar los trastornos mentales de los adolescentes tiene consecuencias que se extienden hasta la edad adulta, y que afectan tanto a la salud física como a la mental y limitan las oportunidades de llevar una vida adulta satisfactoria.
