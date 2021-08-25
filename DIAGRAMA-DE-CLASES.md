@@ -1,1 +1,1 @@
-[Diagrama de clases](https://raw.githubusercontent.com/manulitaf/EFIMERO/master/assets/Diagrama de clases.png)
+.
