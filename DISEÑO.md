@@ -1,5 +1,7 @@
 ![](/Users/carlos_2208/Documents/COLEGIO/INTERFACES/interfaces gibhub/EFIMERO.jpg)
+
 ![](/Users/carlos_2208/Documents/COLEGIO/INTERFACES/interfaces gibhub/login.jpg)
+
 ![](/Users/carlos_2208/Documents/COLEGIO/INTERFACES/interfaces gibhub/registro.jpg)
 ![](/Users/carlos_2208/Documents/COLEGIO/INTERFACES/interfaces gibhub/menu act.jpg)
 ![](/Users/carlos_2208/Documents/COLEGIO/INTERFACES/interfaces gibhub/animaejem off.jpg)
