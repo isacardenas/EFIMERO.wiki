@@ -2,7 +2,7 @@
 ![](https://Users/carlos_2208/Documents/COLEGIO/INTERFACES/interfacesgibhub/login.jpg)
 ![](https://Users/carlos_2208/Documents/COLEGIO/INTERFACES/interfacesgibhub/registro.jpg)
 ![](https://Users/carlos_2208/Documents/COLEGIO/INTERFACES/interfacesgibhub/menuact.jpg)
-![](https://Users/carlos_2208/Documents/COLEGIO/INTERFACES/interfacesgibhub/animaejem off.jpg)
+![](https://Users/carlos_2208/Documents/COLEGIO/INTERFACES/interfacesgibhub/animaejemoff.jpg)
 ![](https://Users/carlos_2208/Documents/COLEGIO/INTERFACES/interfacesgibhub/avataroficial.jpg)
 ![](https://Users/carlos_2208/Documents/COLEGIO/INTERFACES/interfacesgibhub/musicaoficial.jpg)
 ![](https://Users/carlos_2208/Documents/COLEGIO/INTERFACES/interfacesgibhub/YOGATIME.jpg)
