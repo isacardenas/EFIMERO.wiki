@@ -1,4 +1,4 @@
-![](/Users/carlos_2208/Documents/COLEGIO/INTERFACES/interfaces gibhub/EFIMERO.jpg)
+![](https:/Users/carlos_2208/Documents/COLEGIO/INTERFACES/interfaces gibhub/EFIMERO.jpg)
 
 ![](/Users/carlos_2208/Documents/COLEGIO/INTERFACES/interfaces gibhub/login.jpg)
 
