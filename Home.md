@@ -2,7 +2,7 @@ Welcome to the EFIMERO wiki!
 
 # AUTORES
 <br>ISABELA CÁRDENAS<br>
-<br>VANESA ECHAVRRIA<br> 
+<br>VANESA ECHAVARRÍA<br> 
 <br>MARIA CAMILA ROLDAN<br>
 <br>MANUELA TAMAYO<br>
 <br>CARLOS BARRIENTOS<br> 
