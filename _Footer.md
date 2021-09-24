@@ -1,1 +1,0 @@
-[Casos de uso](https://user-images.githubusercontent.com/88780695/134456004-f022b044-53ac-43ce-8065-1312f843ab1c.jpg)
